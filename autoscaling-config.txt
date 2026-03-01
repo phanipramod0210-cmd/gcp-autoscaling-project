@@ -1,0 +1,13 @@
+Managed Instance Group Name:
+autoscale-group
+
+Autoscaling Settings:
+
+Minimum instances: 1
+Maximum instances: 5
+
+Metric:
+CPU Utilization
+
+Target CPU:
+60%

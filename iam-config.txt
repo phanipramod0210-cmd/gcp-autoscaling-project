@@ -1,0 +1,15 @@
+IAM Roles Configured:
+
+Admin User:
+Project Owner
+
+Restricted User:
+Role: Compute Viewer
+
+Permissions:
+
+Compute Viewer:
+- View VM instances
+- View disks
+- View firewall rules
+- Cannot modify resources

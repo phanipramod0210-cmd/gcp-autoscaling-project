@@ -1,0 +1,15 @@
+Firewall Rules Configured:
+
+Rule 1:
+Name: allow-http
+Direction: Ingress
+Source: 0.0.0.0/0
+Protocol: TCP
+Port: 80
+
+Rule 2:
+Name: allow-ssh
+Direction: Ingress
+Source: 0.0.0.0/0
+Protocol: TCP
+Port: 22
